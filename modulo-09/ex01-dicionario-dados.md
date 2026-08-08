@@ -1,4 +1,4 @@
-## EXERCÍCIO 1 - Dicionário de dados completo
+## EXERCÍCIO 1 - Dicionário de dados completo.
 
 ## Tela 1 - Tabela SZ2 no configurador. Prefixo: SZ2, Path: \DATA\, Nome: SZ2990, Descricao: CONTATOS, Modo de acesso compartilhado
 ![Tela 1](https://github.com/biancadiebe/jornada-dev-start/blob/31e98a67193fb717edb0cf416c867142a2826a2a/imagens/imagem16.png)
