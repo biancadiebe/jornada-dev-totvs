@@ -1,6 +1,6 @@
 # TCC – Sistema de Controle de Qualidade de Fornecedores (ISO 9001)
 
-Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) para a **Jornada DEV START – TOTVS**, com foco na automatização e controle de qualidade na entrada de materiais de fornecedores integrados ao ERP Protheus.
+Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) para a **Jornada DEV START - TOTVS**, com foco na automatização e controle de qualidade na entrada de materiais de fornecedores integrados ao ERP Protheus.
 
 ---
 
@@ -18,7 +18,7 @@ O sistema foi criado com base em uma necessidade real de negócio da **Indústri
 
 ## Descrição do Sistema
 
-A solução traz duas tabelas customizadas — **`ZZ1` (Controle de Fornecimento)** e **`ZZ2` (Ocorrências do Fornecedor)** —, totalmente vinculadas às tabelas padrão do Protheus de **Fornecedores (`SA2`)** e **Produtos (`SB1`)**, integradas ao módulo **SIGACOM (Compras)**.
+A solução traz duas tabelas customizadas - **`ZZ1` (Controle de Fornecimento)** e **`ZZ2` (Ocorrências do Fornecedor)** —, totalmente vinculadas às tabelas padrão do Protheus de **Fornecedores (`SA2`)** e **Produtos (`SB1`)**, integradas ao módulo **SIGACOM (Compras)**.
 
 ### Principais Funcionalidades
 * **Cadastro e Gestão:** Controle centralizado da tabela `ZZ1` e registro detalhado das ocorrências na `ZZ2`.
